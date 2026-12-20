@@ -1,0 +1,327 @@
+{
+  "checkedOn": "2026-12-20",
+  "referenceIndex": {
+    "url": "https://ru.wikipedia.org/wiki/Города_Амурской_области",
+    "revisionId": null
+  },
+  "flags": {
+    "belogorsk": {
+      "city": "Белогорск",
+      "status": "svg",
+      "path": "assets/belogorsk/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Белогорск",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Belogorsk_(Amur_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Belogorsk_(Amur_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Belogorsk_(Amur_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Flag_of_Belogorsk_(Amur_oblast).svg",
+        "originalSha256": "b50e0be338cee5e3f5d0f8178df92e2c45170e04e2d5b2d960ade7b5fa695585",
+        "localSha256": "e50be4450e9e617ddf449f242857977acb3e888bbc85340ffdffb4dcce81dd49",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Белогорск_(Амурская_область)",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Белогорска&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4485515&preloadparams[]=Флаг+Белогорска&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/belogorsk.htm",
+        "http://www.belogorck.ru/belogorck/symbol"
+      ],
+      "files": {
+        "index.svg": "e50be4450e9e617ddf449f242857977acb3e888bbc85340ffdffb4dcce81dd49"
+      }
+    },
+    "blagoveshchensk": {
+      "city": "Благовещенск",
+      "status": "svg",
+      "path": "assets/blagoveshchensk/index.svg",
+      "referenceMunicipality": "Флаг · Благовещенск",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Blagoveshchensk.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Blagoveshchensk.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Blagoveshchensk.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Flag_of_Blagoveshchensk.svg",
+        "originalSha256": "129da300bb25acb88ab3f8a0c2b7d63d79e3fe0f5f9d5f3348b0bbd5f8b19524",
+        "localSha256": "db75551e351ea85de7f75e23ae7b6d068535cfd91633bc81f1f27c85cad018f4",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Благовещенск",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Благовещенска_(Амурская_область)&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4485583&preloadparams[]=Флаг+Благовещенска+(Амурская+область)&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/blagoves.htm"
+      ],
+      "files": {
+        "index.svg": "db75551e351ea85de7f75e23ae7b6d068535cfd91633bc81f1f27c85cad018f4"
+      }
+    },
+    "zavitinsk": {
+      "city": "Завитинск",
+      "status": "svg",
+      "path": "assets/zavitinsk/index.svg",
+      "referenceMunicipality": "Флаг Завитинского муниципального округа",
+      "note": "Флаг муниципального образования, центром которого является город.",
+      "reference": {
+        "fileTitle": "Flag_of_Zavitinsky_rayon_(Amur_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zavitinsky_rayon_(Amur_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Zavitinsky_rayon_(Amur_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/85/Flag_of_Zavitinsky_rayon_(Amur_oblast).png",
+        "originalSha256": "e6e656babdf2d4d9de3caaed86f57dcc1b11679efd60155f81eda6692ef9d2ce",
+        "localSha256": "dc167b4939f3f2b9a16ba18f1fcb1674efe385e88ce6bb6ade5173d50913d0b5",
+        "transformations": [
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Завитинск",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/amurska.htm"
+      ],
+      "files": {
+        "index.svg": "dc167b4939f3f2b9a16ba18f1fcb1674efe385e88ce6bb6ade5173d50913d0b5"
+      }
+    },
+    "zeya": {
+      "city": "Зея",
+      "status": "svg",
+      "path": "assets/zeya/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Зея",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Zeya.svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Zeya.svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Zeya.svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/80/Flag_of_Zeya.svg",
+        "originalSha256": "fd781b48502991b034da0e47d3e1472f2fab39d7a4571e2d17fb085cfbcaea0e",
+        "localSha256": "327268d57dfdc68b90945fd4b0447f1474a555ba7f10b4710c46782d9135aafc",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Зея_(город)",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/zeja.htm"
+      ],
+      "files": {
+        "index.svg": "327268d57dfdc68b90945fd4b0447f1474a555ba7f10b4710c46782d9135aafc"
+      }
+    },
+    "raychikhinsk": {
+      "city": "Райчихинск",
+      "status": "svg",
+      "path": "assets/raychikhinsk/index.svg",
+      "referenceMunicipality": "Флаг городского округа города Райчихинска",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Raychikhinsk_(Amur_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Raychikhinsk_(Amur_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Raychikhinsk_(Amur_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Flag_of_Raychikhinsk_(Amur_oblast).svg",
+        "originalSha256": "853dc44412837e5f2ba2434c2649bf14707c2e89b7e1175cc558a0542b559c0a",
+        "localSha256": "f6c5e54ae9c18eada5c8b6d6020c4c05a84ac562ad8f09b7b9a6a5954a41d98a",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Райчихинск",
+        "https://ru.wikipedia.org/w/index.php?title=Флаг_Райчихинска&action=edit&editintro=T:Нет_статьи/editintro&preload=T:Нет_статьи/preload&preloadparams[]=Q4487607&preloadparams[]=Флаг+Райчихинска&preloadparams[]=Универсальная+карточка",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/raichih.htm",
+        "http://www.heraldicum.ru/russia/texts/2011_raicihin.doc"
+      ],
+      "files": {
+        "index.svg": "f6c5e54ae9c18eada5c8b6d6020c4c05a84ac562ad8f09b7b9a6a5954a41d98a"
+      }
+    },
+    "svobodny": {
+      "city": "Свободный",
+      "status": "svg",
+      "path": "assets/svobodny/index.svg",
+      "referenceMunicipality": "Флаг городского округа «Город Свободный»",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Svobodny_(Amur_oblast).svg",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Svobodny_(Amur_oblast).svg",
+        "mediaType": "image/svg+xml"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Svobodny_(Amur_oblast).svg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Flag_of_Svobodny_(Amur_oblast).svg",
+        "originalSha256": "9d57f2211ecabaf3c52345aa920408ae4bb00c369eb860c5db13c30cd4d725ee",
+        "localSha256": "9d7042b54e3e4dc9e44d9bee9733c4dc5f014c8bac679648a6110b6e8579aac0",
+        "transformations": [
+          "Wikimedia SVG",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Свободный_(город)",
+        "https://ru.wikipedia.org/wiki/Флаг_Свободного_(Амурская_область)?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/svobodn.htm"
+      ],
+      "files": {
+        "index.svg": "9d7042b54e3e4dc9e44d9bee9733c4dc5f014c8bac679648a6110b6e8579aac0"
+      }
+    },
+    "skovorodino": {
+      "city": "Сковородино",
+      "status": "svg",
+      "path": "assets/skovorodino/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования Сковородинский район",
+      "note": "Флаг муниципального образования, центром которого является город.",
+      "reference": {
+        "fileTitle": "Flag_of_Skovorodinsky_rayon_(Amur_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Skovorodinsky_rayon_(Amur_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Skovorodinsky_rayon_(Amur_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Flag_of_Skovorodinsky_rayon_(Amur_oblast).png",
+        "originalSha256": "8e5946e67f7a392bbf07455b010651823ca8ef6d185ef37f134b5beabe7e37f1",
+        "localSha256": "63f8b02e39afc46649fbe3a39857b57078c55ea59387c211b174e7050fe03488",
+        "transformations": [
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Сковородино",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/amurska.htm"
+      ],
+      "files": {
+        "index.svg": "63f8b02e39afc46649fbe3a39857b57078c55ea59387c211b174e7050fe03488"
+      }
+    },
+    "tynda": {
+      "city": "Тында",
+      "status": "svg",
+      "path": "assets/tynda/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования города Тынды",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Tynda_(Amur_oblast).png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Tynda_(Amur_oblast).png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Tynda_(Amur_oblast).png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Flag_of_Tynda_(Amur_oblast).png",
+        "originalSha256": "315540948c4affaa588553148069f4dd0b464def61d502ad888efa70c1b229c5",
+        "localSha256": "14d271364d8f1bbae236534f038c2f7338ad6c02d252a48110885f59145d635c",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Тында",
+        "https://ru.wikipedia.org/wiki/Флаг_Тынды?action=edit&redlink=1",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/tynda.htm"
+      ],
+      "files": {
+        "imagegen.png": "a89c9c77cbc21c08ad26c81b5754105df359663c42d47a64d28227d02dc3fa5b",
+        "index.svg": "14d271364d8f1bbae236534f038c2f7338ad6c02d252a48110885f59145d635c"
+      }
+    },
+    "tsiolkovsky": {
+      "city": "Циолковский",
+      "status": "svg",
+      "path": "assets/tsiolkovsky/index.svg",
+      "referenceMunicipality": "Флаг · Циолковский",
+      "note": "",
+      "reference": {
+        "fileTitle": "Флаг_Циолковского.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Флаг_Циолковского.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Флаг_Циолковского.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Флаг_Циолковского.png",
+        "originalSha256": "52568beae547fceca66fd72f69c8c5ebd6e1e49fc55e85da73551fa180a53537",
+        "localSha256": "4264d053f883aea355542cb4c8790fccba925b73e7377347080d12f6125e94f7",
+        "transformations": [
+          "ImageGen reference",
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Циолковский_(город)",
+        "https://ru.wikipedia.org/wiki/Файл:Флаг_Циолковского.png",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/uglegor8.htm"
+      ],
+      "files": {
+        "imagegen.png": "acaa94b03b6c1e0e8dc9827ae9e5dcb871f1a046c8505be04359a9e84cf376bd",
+        "index.svg": "4264d053f883aea355542cb4c8790fccba925b73e7377347080d12f6125e94f7"
+      }
+    },
+    "shimanovsk": {
+      "city": "Шимановск",
+      "status": "svg",
+      "path": "assets/shimanovsk/index.svg",
+      "referenceMunicipality": "Флаг муниципального образования город Шимановск",
+      "note": "",
+      "reference": {
+        "fileTitle": "Flag_of_Shimanovsk.png",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Shimanovsk.png",
+        "mediaType": "image/png"
+      },
+      "source": {
+        "fileTitle": "Flag_of_Shimanovsk.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Flag_of_Shimanovsk.png",
+        "originalSha256": "41bf98bbc0e87b250b98917cf4df26ca09de01fcbba5aaeedd13c9c905244430",
+        "localSha256": "cadfcfac62d57166c8958704812e69a2ca317d27d417b2a33322243f38b7feb3",
+        "transformations": [
+          "PNG",
+          "Potrace Bézier paths",
+          "SVGO multipass"
+        ]
+      },
+      "references": [
+        "https://ru.wikipedia.org/wiki/Шимановск",
+        "https://ru.wikipedia.org/wiki/Флаги_Амурской_области",
+        "https://www.vexillographia.ru/russia/subjects/towns/shimanov.htm"
+      ],
+      "files": {
+        "index.svg": "cadfcfac62d57166c8958704812e69a2ca317d27d417b2a33322243f38b7feb3"
+      }
+    }
+  },
+  "excluded": {}
+}
