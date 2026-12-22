@@ -6,30 +6,30 @@ ESM-коллекция SVG-флагов городов Амурской обла
 
 [Список городов Амурской области](https://ru.wikipedia.org/wiki/Города_Амурской_области) содержит 10 записей. В пакет включено флагов — 10. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага. 
 
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 ## Превью
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Белогорск | <img src="./assets/belogorsk/index.svg" width="120" alt="Белогорск"> | `belogorsk` |
-| Благовещенск | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Благовещенск"> | `blagoveshchensk` |
-| Завитинск | <img src="./assets/zavitinsk/index.svg" width="120" alt="Завитинск"> | `zavitinsk` |
-| Зея | <img src="./assets/zeya/index.svg" width="120" alt="Зея"> | `zeya` |
-| Райчихинск | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Райчихинск"> | `raychikhinsk` |
-| Свободный | <img src="./assets/svobodny/index.svg" width="120" alt="Свободный"> | `svobodny` |
-| Сковородино | <img src="./assets/skovorodino/index.svg" width="120" alt="Сковородино"> | `skovorodino` |
-| Тында | <img src="./assets/tynda/index.svg" width="120" alt="Тында"> | `tynda` |
-| Циолковский | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Циолковский"> | `tsiolkovsky` |
-| Шимановск | <img src="./assets/shimanovsk/index.svg" width="120" alt="Шимановск"> | `shimanovsk` |
+| [Белогорск](<https://commons.wikimedia.org/wiki/File:Flag_of_Belogorsk_(Amur_oblast).svg>) | <img src="./assets/belogorsk/index.svg" width="120" alt="Белогорск"> | `belogorsk` |
+| [Благовещенск](<https://commons.wikimedia.org/wiki/File:Flag_of_Blagoveshchensk.svg>) | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Благовещенск"> | `blagoveshchensk` |
+| [Завитинск](<https://commons.wikimedia.org/wiki/File:Flag_of_Zavitinsky_rayon_(Amur_oblast).png>) | <img src="./assets/zavitinsk/index.svg" width="120" alt="Завитинск"> | `zavitinsk` |
+| [Зея](<https://commons.wikimedia.org/wiki/File:Flag_of_Zeya.svg>) | <img src="./assets/zeya/index.svg" width="120" alt="Зея"> | `zeya` |
+| [Райчихинск](<https://commons.wikimedia.org/wiki/File:Flag_of_Raychikhinsk_(Amur_oblast).svg>) | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Райчихинск"> | `raychikhinsk` |
+| [Свободный](<https://commons.wikimedia.org/wiki/File:Flag_of_Svobodny_(Amur_oblast).svg>) | <img src="./assets/svobodny/index.svg" width="120" alt="Свободный"> | `svobodny` |
+| [Сковородино](<https://commons.wikimedia.org/wiki/File:Flag_of_Skovorodinsky_rayon_(Amur_oblast).png>) | <img src="./assets/skovorodino/index.svg" width="120" alt="Сковородино"> | `skovorodino` |
+| [Тында](<https://commons.wikimedia.org/wiki/File:Flag_of_Tynda_(Amur_oblast).png>) | <img src="./assets/tynda/index.svg" width="120" alt="Тында"> | `tynda` |
+| [Циолковский](<https://commons.wikimedia.org/wiki/File:Флаг_Циолковского.png>) | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Циолковский"> | `tsiolkovsky` |
+| [Шимановск](<https://commons.wikimedia.org/wiki/File:Flag_of_Shimanovsk.png>) | <img src="./assets/shimanovsk/index.svg" width="120" alt="Шимановск"> | `shimanovsk` |
 
 ## Возможности
 
@@ -64,6 +64,7 @@ console.log(settlements[0]);
 //   "code": "BELOGORSK",
 //   "nameRu": "Белогорск",
 //   "nameEn": "Belogorsk",
+//   "flagAlt": "Флаг муниципального образования город Белогорск",
 //   "aliases": []
 // }
 
@@ -157,7 +158,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

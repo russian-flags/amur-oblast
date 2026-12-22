@@ -6,30 +6,30 @@ Native ESM collection of SVG city flags and city metadata for Amur Oblast, Russi
 
 The [city list](https://ru.wikipedia.org/wiki/Города_Амурской_области) contains 10 cities. The package includes 10 flags. Townships and villages are excluded.
 
-Some entries represent the surrounding municipality. See the [source records](assets/sources.json) for scope and provenance. Reconstructions may differ in detail.
+Some entries represent the surrounding municipality. Reconstructions may differ in detail.
 
 Files live at `assets/<slug>/index.svg`, and the build copies them to `dist/flags/<slug>.svg`.
 
 ## Coverage
 
-See the source file for municipal attribution and original image links. 
 
-Each flag lives at `assets/<slug>/index.svg`. The [source records](assets/sources.json) include source URLs and processing steps.
+
+The city names in the preview link to the flag sources. The default image descriptions (`flagAlt`) are in [`src/settlements.ts`](./src/settlements.ts).
 
 ## Preview
 
 | City | Flag | slug |
 | --- | --- | --- |
-| Belogorsk | <img src="./assets/belogorsk/index.svg" width="120" alt="Belogorsk"> | `belogorsk` |
-| Blagoveshchensk | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Blagoveshchensk"> | `blagoveshchensk` |
-| Zavitinsk | <img src="./assets/zavitinsk/index.svg" width="120" alt="Zavitinsk"> | `zavitinsk` |
-| Zeya | <img src="./assets/zeya/index.svg" width="120" alt="Zeya"> | `zeya` |
-| Raychikhinsk | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Raychikhinsk"> | `raychikhinsk` |
-| Svobodny | <img src="./assets/svobodny/index.svg" width="120" alt="Svobodny"> | `svobodny` |
-| Skovorodino | <img src="./assets/skovorodino/index.svg" width="120" alt="Skovorodino"> | `skovorodino` |
-| Tynda | <img src="./assets/tynda/index.svg" width="120" alt="Tynda"> | `tynda` |
-| Tsiolkovsky | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Tsiolkovsky"> | `tsiolkovsky` |
-| Shimanovsk | <img src="./assets/shimanovsk/index.svg" width="120" alt="Shimanovsk"> | `shimanovsk` |
+| [Belogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Belogorsk_(Amur_oblast).svg>) | <img src="./assets/belogorsk/index.svg" width="120" alt="Belogorsk"> | `belogorsk` |
+| [Blagoveshchensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Blagoveshchensk.svg>) | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Blagoveshchensk"> | `blagoveshchensk` |
+| [Zavitinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Zavitinsky_rayon_(Amur_oblast).png>) | <img src="./assets/zavitinsk/index.svg" width="120" alt="Zavitinsk"> | `zavitinsk` |
+| [Zeya](<https://commons.wikimedia.org/wiki/File:Flag_of_Zeya.svg>) | <img src="./assets/zeya/index.svg" width="120" alt="Zeya"> | `zeya` |
+| [Raychikhinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Raychikhinsk_(Amur_oblast).svg>) | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Raychikhinsk"> | `raychikhinsk` |
+| [Svobodny](<https://commons.wikimedia.org/wiki/File:Flag_of_Svobodny_(Amur_oblast).svg>) | <img src="./assets/svobodny/index.svg" width="120" alt="Svobodny"> | `svobodny` |
+| [Skovorodino](<https://commons.wikimedia.org/wiki/File:Flag_of_Skovorodinsky_rayon_(Amur_oblast).png>) | <img src="./assets/skovorodino/index.svg" width="120" alt="Skovorodino"> | `skovorodino` |
+| [Tynda](<https://commons.wikimedia.org/wiki/File:Flag_of_Tynda_(Amur_oblast).png>) | <img src="./assets/tynda/index.svg" width="120" alt="Tynda"> | `tynda` |
+| [Tsiolkovsky](<https://commons.wikimedia.org/wiki/File:Флаг_Циолковского.png>) | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Tsiolkovsky"> | `tsiolkovsky` |
+| [Shimanovsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Shimanovsk.png>) | <img src="./assets/shimanovsk/index.svg" width="120" alt="Shimanovsk"> | `shimanovsk` |
 
 ## Features
 
@@ -64,6 +64,7 @@ console.log(settlements[0]);
 //   "code": "BELOGORSK",
 //   "nameRu": "Белогорск",
 //   "nameEn": "Belogorsk",
+//   "flagAlt": "Флаг муниципального образования город Белогорск",
 //   "aliases": []
 // }
 
@@ -157,7 +158,7 @@ Unknown values are ignored and do not throw.
 
 | Export | Description |
 | --- | --- |
-| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Metadata array `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Array of all available slugs. |
 | `normalizeSettlementInput(input)` | Normalizes user input before lookup. |
 | `resolveSettlementSlug(input)` | Returns a slug by slug, code, name, or alias. |

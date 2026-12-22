@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/tynda.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг муниципального образования города Тынды", options);
+  return createFlagImage(src, "Флаг муниципального образования города Тынды", options);
 }
 
 export default createImage;
