@@ -18,18 +18,18 @@ The city names in the preview link to the flag sources. The default image descri
 
 ## Preview
 
-| City | Flag | slug |
-| --- | --- | --- |
-| [Belogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Belogorsk_(Amur_oblast).svg>) | <img src="./assets/belogorsk/index.svg" width="120" alt="Belogorsk"> | `belogorsk` |
-| [Blagoveshchensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Blagoveshchensk.svg>) | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Blagoveshchensk"> | `blagoveshchensk` |
-| [Zavitinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Zavitinsky_rayon_(Amur_oblast).png>) | <img src="./assets/zavitinsk/index.svg" width="120" alt="Zavitinsk"> | `zavitinsk` |
-| [Zeya](<https://commons.wikimedia.org/wiki/File:Flag_of_Zeya.svg>) | <img src="./assets/zeya/index.svg" width="120" alt="Zeya"> | `zeya` |
-| [Raychikhinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Raychikhinsk_(Amur_oblast).svg>) | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Raychikhinsk"> | `raychikhinsk` |
-| [Svobodny](<https://commons.wikimedia.org/wiki/File:Flag_of_Svobodny_(Amur_oblast).svg>) | <img src="./assets/svobodny/index.svg" width="120" alt="Svobodny"> | `svobodny` |
-| [Skovorodino](<https://commons.wikimedia.org/wiki/File:Flag_of_Skovorodinsky_rayon_(Amur_oblast).png>) | <img src="./assets/skovorodino/index.svg" width="120" alt="Skovorodino"> | `skovorodino` |
-| [Tynda](<https://commons.wikimedia.org/wiki/File:Flag_of_Tynda_(Amur_oblast).png>) | <img src="./assets/tynda/index.svg" width="120" alt="Tynda"> | `tynda` |
-| [Tsiolkovsky](<https://commons.wikimedia.org/wiki/File:Флаг_Циолковского.png>) | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Tsiolkovsky"> | `tsiolkovsky` |
-| [Shimanovsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Shimanovsk.png>) | <img src="./assets/shimanovsk/index.svg" width="120" alt="Shimanovsk"> | `shimanovsk` |
+| City | Flag | Size | slug |
+| --- | --- | ---: | --- |
+| [Belogorsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Belogorsk_(Amur_oblast).svg>) | <img src="./assets/belogorsk/index.svg" width="120" alt="Belogorsk"> | 548 bytes | `belogorsk` |
+| [Blagoveshchensk](<https://commons.wikimedia.org/wiki/File:Flag_of_Blagoveshchensk.svg>) | <img src="./assets/blagoveshchensk/index.svg" width="120" alt="Blagoveshchensk"> | 1.27 KB | `blagoveshchensk` |
+| [Zavitinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Zavitinsky_rayon_(Amur_oblast).png>) | <img src="./assets/zavitinsk/index.svg" width="120" alt="Zavitinsk"> | 1.97 KB | `zavitinsk` |
+| [Zeya](<https://commons.wikimedia.org/wiki/File:Flag_of_Zeya.svg>) | <img src="./assets/zeya/index.svg" width="120" alt="Zeya"> | 426 bytes | `zeya` |
+| [Raychikhinsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Raychikhinsk_(Amur_oblast).svg>) | <img src="./assets/raychikhinsk/index.svg" width="120" alt="Raychikhinsk"> | 641 bytes | `raychikhinsk` |
+| [Svobodny](<https://commons.wikimedia.org/wiki/File:Flag_of_Svobodny_(Amur_oblast).svg>) | <img src="./assets/svobodny/index.svg" width="120" alt="Svobodny"> | 283 bytes | `svobodny` |
+| [Skovorodino](<https://commons.wikimedia.org/wiki/File:Flag_of_Skovorodinsky_rayon_(Amur_oblast).png>) | <img src="./assets/skovorodino/index.svg" width="120" alt="Skovorodino"> | 14.73 KB | `skovorodino` |
+| [Tynda](<https://commons.wikimedia.org/wiki/File:Flag_of_Tynda_(Amur_oblast).png>) | <img src="./assets/tynda/index.svg" width="120" alt="Tynda"> | 833 bytes | `tynda` |
+| [Tsiolkovsky](<https://commons.wikimedia.org/wiki/File:Флаг_Циолковского.png>) | <img src="./assets/tsiolkovsky/index.svg" width="120" alt="Tsiolkovsky"> | 636 bytes | `tsiolkovsky` |
+| [Shimanovsk](<https://commons.wikimedia.org/wiki/File:Flag_of_Shimanovsk.png>) | <img src="./assets/shimanovsk/index.svg" width="120" alt="Shimanovsk"> | 1.41 KB | `shimanovsk` |
 
 ## Features
 
